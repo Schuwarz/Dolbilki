@@ -1,0 +1,140 @@
+@font-face {
+  font-family: 'Swanston';
+  src: url('./assets/fonts/Swanston.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Swanston';
+  src: url('./assets/fonts/SwanstonBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+}
+
+#root {
+  font-family: 'Swanston', sans-serif;
+}
+
+.container {
+  max-width: 1920px;
+  padding: 0 50px;
+  margin: 0 auto;
+}
+
+.nav__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  background-color: #30004A;
+}
+
+.nav__logo {
+  font-weight: 600;
+  font-size: 64px;
+  transition: .3s;
+}
+
+.nav__logo:hover {
+  color: #fff;
+}
+
+.nav__burger, .nav__burger-menu {
+  display: flex;
+  gap: 100px;
+}
+
+.nav__burger-menu {
+  display: none;
+}
+
+.nav__burger-menu--open {
+  display: flex;
+}
+
+.nav__burger-link:hover {
+  outline: 3px solid #2E9AFF;
+}
+
+.stopwatch__container {}
+
+.stopwatch__container, .stopwatch__circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.stopwatch__circle {
+  min-width: 450px;
+  min-height: 450px;
+  background-color: #0B0718;
+  border-radius: 50%;
+}
+
+.stopwatch__display {
+  font-size: 100px;
+}
+
+.stopwatch__buttons-upside, .stopwatch__buttons-bottom {
+  display: flex;
+  gap: 450px;
+}
+
+.stopwatch__buttons-upside {
+  transform: translateY(60%);
+}
+
+.stopwatch__buttons-bottom {
+  transform: translateY(-60%);
+}
+
+.stopwatch__button {
+  width: 280px;
+  height: 280px;
+}
+
+.stopwatch__button:hover {
+  outline: 5px solid #2E9AFF;
+}
+
+.stopwatch__text {
+  font-size: 48px;
+}
+
+.stopwatch__text-start, .stopwatch__text-reset {
+  transform: rotate(45deg);
+}
+
+.stopwatch__text-stop, .stopwatch__text-options {
+  transform: rotate(-45deg);
+}
+
+.stopwatch__button-start, .stopwatch__button-options {
+  transform: translateX(-60%);
+}
+
+.stopwatch__button-stop, .stopwatch__button-reset {
+  transform: translateX(60%);
+}
+
+.stopwatch__button-start {
+  background: url('../public/start.svg') 0 0 / 100% no-repeat;
+}
+
+.stopwatch__button-options {
+  background: url('../public/options.svg') 0 0 / 100% no-repeat;
+}
+
+.stopwatch__button-options:hover {
+  outline: 5px solid red;
+}
+
+.stopwatch__button-stop {
+  background: url('../public/delete.svg') 0 0 / 100% no-repeat;
+}
+
+.stopwatch__button-reset {
+  background: url('../public/reset.svg') 0 0 / 100% no-repeat;
+}
